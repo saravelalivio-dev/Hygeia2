@@ -4,7 +4,7 @@ Every number from the paper, in one place.
     HYGEIA: A Multi-Objective Pareto Optimization and Normal Mode Eigenvalue Framework 
     as an Interpretable Deep Learning Pipeline for Multi-Drug-Resistant Klebsiella pneumoniae Antimicrobial Peptide Synthesis
     Alivio, S. B. Y.; Cuering, P. F. T.; Oros, L. B. L.
-    Davao City National High School, DepEd Regional Science & Technology Fair 2026 Digos City, Philippines
+    Davao City National High School, DepEd Regional Science & Technology Fair 2026 
 
 Keeping the tables here instead of scattered through the app means the site
 can't drift out of step with the manuscript. Each block says which table it

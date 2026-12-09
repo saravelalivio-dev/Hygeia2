@@ -5,7 +5,7 @@ Every number from the paper, in one place.
     Multi-Objective Pareto Optimization for De Novo Antimicrobial Peptide
     Design in Klebsiella pneumoniae
     Alivio, S. B. Y.; Cuering, P. F. T.; Oros, L. B. L.
-    Davao City National High School, DepEd Division Science & Technology Fair 2026
+    Davao City National High School, DepEd Regional Science & Technology Fair 2026 Digos City, Philippines
 
 Keeping the tables here instead of scattered through the app means the site
 can't drift out of step with the manuscript. Each block says which table it
@@ -19,8 +19,8 @@ from __future__ import annotations
 PROJECT = {
     "acronym": "HYGEIA",
     "title": (
-        "An Interpretable Deep Learning and Multi-Objective Pipeline for "
-        "De Novo Antimicrobial Peptide Design targeting Klebsiella pneumoniae"
+        "A Multi-Objective Pareto Optimization and Normal Mode Eigenvalue Framework as an Interpretable Deep Learning Pipeline"
+        "for Multi-Drug-Resistant Klebsiella pneumoniae Antimicrobial Peptide Synthesis"
     ),
     "institution": "Davao City National High School",
     "category": "Mathematics and Computational Science - Team Category",

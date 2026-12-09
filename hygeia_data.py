@@ -1,9 +1,8 @@
 """
 Every number from the paper, in one place.
 
-    HYGEIA: A Finite Element Modeling and Continuum Mechanics Framework with
-    Multi-Objective Pareto Optimization for De Novo Antimicrobial Peptide
-    Design in Klebsiella pneumoniae
+    HYGEIA: A Multi-Objective Pareto Optimization and Normal Mode Eigenvalue Framework 
+    as an Interpretable Deep Learning Pipeline for Multi-Drug-Resistant Klebsiella pneumoniae Antimicrobial Peptide Synthesis
     Alivio, S. B. Y.; Cuering, P. F. T.; Oros, L. B. L.
     Davao City National High School, DepEd Regional Science & Technology Fair 2026 Digos City, Philippines
 
